@@ -1,0 +1,9 @@
+{
+  "name": "FSIS Regulatory Navigator",
+  "short_name": "FSIS Navigator",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f6f8",
+  "theme_color": "#17324d",
+  "description": "A practical FSIS regulatory reference and inspection-work worksheet."
+}
